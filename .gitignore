@@ -1,0 +1,26 @@
+# KiCad temporary and backup files
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*.bak
+*.bck
+*.lck
+~*.lck
+*-backups/
+fp-info-cache
+_autosave-*
+
+# Arduino build files
+build/
+*.hex
+*.elf
+*.o
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Excel temporary files
+~$*.xlsx

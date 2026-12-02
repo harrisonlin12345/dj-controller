@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "DJ_Controller")(type "KiCad")(uri "${KIPRJMOD}/DJ_Controller.pretty")(options "")(descr ""))
+)
